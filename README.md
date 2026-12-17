@@ -224,4 +224,7 @@ If you have an idea that mixes **data, AI, and business impact**, let's connect:
   <i>"Turning data into intelligence, and intelligence into business impact."</i>
 </p>
 
+
 <!-- N1colasFD/N1colasFD is a special repository because its README.md appears on the GitHub profile. -->
+<img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=90&color=0:5b2be0,100:1a1b27" width="100%" alt="">
+
